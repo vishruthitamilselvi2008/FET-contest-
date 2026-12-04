@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="PetHouse Logo">
+  <circle cx="32" cy="32" r="30" fill="#344638"/>
+  <path d="M18 33L32 20L46 33" stroke="#F7F1E7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 30V45C22 46.1 22.9 47 24 47H40C41.1 47 42 46.1 42 45V30" stroke="#F7F1E7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="32" cy="40.5" rx="4.2" ry="3.4" fill="#B87960"/>
+  <circle cx="27.2" cy="35.6" r="1.7" fill="#E6D6C2"/>
+  <circle cx="32" cy="34.2" r="1.7" fill="#E6D6C2"/>
+  <circle cx="36.8" cy="35.6" r="1.7" fill="#E6D6C2"/>
+</svg>

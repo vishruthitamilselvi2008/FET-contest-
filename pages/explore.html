@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore Rescued Pets and Breed Pets on PetHouse with filters by category, breed, age, and location." />
+    <title>Explore Pets — PetHouse</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/paw-logo.svg" />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/explore.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Discover Companions</span>
+          <h1>Explore Pets Waiting for Home</h1>
+          <p>
+            Browse rescued companions awaiting adoption alongside responsibly raised breed pets from verified sample providers.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-sm">
+        <div class="container">
+          <!-- Filters -->
+          <div class="filter-panel" aria-label="Pet Filters">
+            <div class="filter-tabs" role="tablist" aria-label="Pet Categories">
+              <button type="button" class="filter-tab active" data-category="all">All Companions</button>
+              <button type="button" class="filter-tab" data-category="rescued">Rescued Pets</button>
+              <button type="button" class="filter-tab" data-category="breed">Breed Pets</button>
+            </div>
+
+            <div class="filter-controls">
+              <div class="filter-field">
+                <label for="filter-category">Category</label>
+                <select id="filter-category">
+                  <option value="all">All Categories</option>
+                  <option value="rescued">Rescued Pets</option>
+                  <option value="breed">Breed Pets</option>
+                </select>
+              </div>
+
+              <div class="filter-field">
+                <label for="filter-breed">Breed</label>
+                <select id="filter-breed">
+                  <option value="all">All Breeds</option>
+                </select>
+              </div>
+
+              <div class="filter-field">
+                <label for="filter-age">Age Group</label>
+                <select id="filter-age">
+                  <option value="all">Any Age</option>
+                  <option value="puppy">Puppy / Kitten (&lt; 1 yr)</option>
+                  <option value="young">Young Adult (1 – 2 yrs)</option>
+                  <option value="adult">Adult (3 – 4 yrs)</option>
+                  <option value="senior">Senior (5+ yrs)</option>
+                </select>
+              </div>
+
+              <div class="filter-field">
+                <label for="filter-location">Location</label>
+                <select id="filter-location">
+                  <option value="all">All Cities</option>
+                </select>
+              </div>
+
+              <div>
+                <button type="button" id="reset-filters-btn" class="btn btn-outline btn-sm">Reset</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="explore-results-bar">
+            <p class="results-count" id="results-count">Loading companions...</p>
+            <span style="font-size: 0.86rem; color: var(--text-muted);">
+              Sample demonstration listings — click any pet to view full profile
+            </span>
+          </div>
+
+          <!-- Rescued Pets Section -->
+          <section id="rescued-section" class="category-section" aria-labelledby="rescued-heading">
+            <div class="category-section-heading">
+              <div>
+                <h2 id="rescued-heading">Rescued Pets</h2>
+                <p>Animals in privacy-safe foster care with short rescue stories and adoption availability.</p>
+              </div>
+              <a href="stories.html" class="btn btn-outline btn-sm">Read Full Rescue Stories</a>
+            </div>
+            <div id="rescued-pets-grid" class="pet-grid"></div>
+          </section>
+
+          <!-- Breed Pets Section -->
+          <section id="breed-section" class="category-section" aria-labelledby="breed-heading">
+            <div class="category-section-heading">
+              <div>
+                <h2 id="breed-heading">Breed Pets</h2>
+                <p>Companions listed with transparent fee details and responsible provider information.</p>
+              </div>
+              <a href="shop-details.html" class="btn btn-outline btn-sm">View All Providers</a>
+            </div>
+            <div id="breed-pets-grid" class="pet-grid"></div>
+          </section>
+
+          <!-- Empty State -->
+          <div id="explore-empty-state" class="empty-state hidden">
+            <h3>No pets match those filters</h3>
+            <p>Try widening the breed, age, or city selection to discover more companions.</p>
+            <button type="button" id="empty-reset-btn" class="btn btn-primary btn-sm">Show All Companions</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/explore.js"></script>
+  </body>
+</html>

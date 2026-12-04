@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Learn about Blue Cross animal welfare work, access official Blue Cross channels, and try PetHouse's simulated donation experience." />
+    <title>Blue Cross Support &amp; Donation — PetHouse</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/paw-logo.svg" />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/donation.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Animal Welfare &amp; Support</span>
+          <h1>Little Acts. Big Second Chances.</h1>
+          <p>
+            Discover how Blue Cross organizations protect sick, injured, and homeless animals—and experience our symbolic rescue gate demonstration.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-sm">
+        <div class="container">
+          <div class="demo-banner" style="margin-bottom: 2.25rem;">
+            <strong>Important Notice &amp; Simulated Payment Disclaimer:</strong>
+            <span>
+              PetHouse is an independent educational/prototype project and does <strong>not</strong> claim an official partnership with Blue Cross. No real money is collected on this page; the interactive donation form is a <strong>simulated payment demonstration</strong>. To make an actual donation, please visit an official Blue Cross website linked below.
+            </span>
+          </div>
+
+          <div class="donation-layout">
+            <!-- Left Column: Blue Cross Information & Official Links -->
+            <article class="welfare-info-card">
+              <span class="eyebrow">About Blue Cross</span>
+              <h2>Compassion in Action for Animals</h2>
+              <p>
+                Blue Cross animal welfare charities work tirelessly to rescue injured street animals, run humane animal birth control programs, operate veterinary hospitals, and rehome abandoned pets into loving families.
+              </p>
+              <p>
+                Even modest acts of generosity support emergency wound dressing, clean shelter bedding, vaccinations, and warm meals for animals with nowhere else to turn.
+              </p>
+
+              <div class="welfare-pillars">
+                <div class="welfare-pillar">
+                  <strong>Emergency Rescue &amp; Ambulances</strong>
+                  <span>24/7 response for injured, sick, or distressed street animals.</span>
+                </div>
+                <div class="welfare-pillar">
+                  <strong>Veterinary Care &amp; Rehabilitation</strong>
+                  <span>Surgeries, vaccinations, sterilization, and patient recovery wards.</span>
+                </div>
+                <div class="welfare-pillar">
+                  <strong>Humane Adoption &amp; Education</strong>
+                  <span>Helping rescued animals find permanent, compassionate homes.</span>
+                </div>
+              </div>
+
+              <div class="official-links-box">
+                <h3>Official Blue Cross Donation Channels</h3>
+                <p style="font-size: 0.9rem; margin-bottom: 0;">
+                  Real contributions should always be made directly through authorised Blue Cross websites:
+                </p>
+                <div class="official-links-list">
+                  <a
+                    href="https://bluecrossofindia.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm"
+                  >
+                    Blue Cross of India (Official) &nearr;
+                  </a>
+                  <a
+                    href="https://www.bluecross.org.uk/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    Blue Cross UK (Official) &nearr;
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Right Column: Interactive Simulated Donation & Gate Animation -->
+            <section class="donation-panel" aria-label="Simulated Donation Experience">
+              <p class="donation-motto">“Little Acts. Big Second Chances.”</p>
+              <h2>Simulated Support Experience</h2>
+              <p style="font-size: 0.94rem;">
+                Select a contribution tier and confirm the simulated payment step to watch the shelter gate open.
+              </p>
+
+              <form id="donation-form" novalidate>
+                <div class="amount-grid" role="group" aria-label="Donation Amount Options">
+                  <button type="button" class="amount-option" data-amount="100">
+                    &#8377;100
+                    <span>Warm meals for a day</span>
+                  </button>
+                  <button type="button" class="amount-option" data-amount="250">
+                    &#8377;250
+                    <span>Basic dressing &amp; tonic</span>
+                  </button>
+                  <button type="button" class="amount-option selected" data-amount="500">
+                    &#8377;500
+                    <span>Essential vaccination</span>
+                  </button>
+                  <button type="button" class="amount-option" data-amount="1000">
+                    &#8377;1,000
+                    <span>Emergency clinic care</span>
+                  </button>
+                </div>
+
+                <div class="custom-amount-wrap">
+                  <label for="custom-amount">Or enter custom simulated amount (&#8377;)</label>
+                  <input type="number" id="custom-amount" min="50" step="50" placeholder="e.g., 1500" />
+                </div>
+
+                <div class="donor-fields">
+                  <div class="donor-field">
+                    <label for="donor-name">Your Name</label>
+                    <input type="text" id="donor-name" placeholder="Ananya Sharma" required />
+                  </div>
+                  <div class="donor-field">
+                    <label for="donor-email">Email Address</label>
+                    <input type="email" id="donor-email" placeholder="you@example.com" required />
+                  </div>
+                </div>
+
+                <div class="sim-payment-box">
+                  <strong>Simulated Payment Confirmation (Demo Only)</strong>
+                  <p style="font-size: 0.84rem; margin-top: 0.25rem;">
+                    No card or UPI transaction occurs. Checking below simulates a successful payment confirmation.
+                  </p>
+                  <label class="sim-confirm-check" for="sim-confirm-check">
+                    <input type="checkbox" id="sim-confirm-check" />
+                    <span>I understand this is a simulated demonstration and confirm this test pledge.</span>
+                  </label>
+                </div>
+
+                <p class="donation-error" id="donation-error" role="alert"></p>
+
+                <button type="submit" class="btn btn-secondary" style="width: 100%;">
+                  Confirm Simulated Donation
+                </button>
+              </form>
+
+              <!-- Symbolic Shelter Gate Animation -->
+              <div class="sanctuary-gate-stage" id="sanctuary-gate-stage" aria-live="polite">
+                <div class="gate-scene" aria-hidden="true">
+                  <div class="gate-sun"></div>
+
+                  <svg class="gate-dog" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="60" cy="86" rx="28" ry="6" fill="rgba(52,70,56,0.22)" />
+                    <path d="M36 56C36 44 46 37 60 37C74 37 84 44 84 56V78H72V64H48V78H36V56Z" fill="#B87960" />
+                    <circle cx="60" cy="30" r="16" fill="#C98A70" />
+                    <path d="M46 24C41 18 42 10 49 14L53 21Z" fill="#665044" />
+                    <path d="M74 24C79 18 78 10 71 14L67 21Z" fill="#665044" />
+                    <circle cx="54" cy="28" r="2.2" fill="#2B241F" />
+                    <circle cx="66" cy="28" r="2.2" fill="#2B241F" />
+                    <ellipse cx="60" cy="34" rx="3.4" ry="2.4" fill="#2B241F" />
+                    <path d="M56 38C58 41 62 41 64 38" stroke="#2B241F" stroke-width="2" stroke-linecap="round" />
+                    <path d="M84 54C92 49 95 41 90 36" stroke="#B87960" stroke-width="5" stroke-linecap="round" />
+                  </svg>
+
+                  <div class="gate-door gate-door-left"></div>
+                  <div class="gate-door gate-door-right"></div>
+                </div>
+
+                <p class="gate-status-text" id="gate-status-text">
+                  Shelter gate is currently closed. Confirm a simulated contribution above to open the gate.
+                </p>
+                <p class="gate-receipt hidden" id="gate-receipt"></p>
+                <button type="button" id="reset-gate-btn" class="btn btn-outline btn-sm hidden" style="margin-top: 0.85rem;">
+                  Reset Gate Animation
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/donation.js"></script>
+  </body>
+</html>

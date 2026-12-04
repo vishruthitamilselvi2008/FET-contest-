@@ -1,0 +1,153 @@
+/* ==========================================================================
+   PetHouse — Responsible Pet Providers Page Styles
+   ========================================================================== */
+
+.providers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.75rem;
+}
+
+.provider-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.provider-card.highlighted {
+  border-color: var(--terracotta);
+  box-shadow: 0 0 0 4px rgba(184, 121, 96, 0.16), var(--shadow-md);
+}
+
+.provider-header {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 2rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--border-soft);
+  margin-bottom: 1.75rem;
+}
+
+.provider-header h2 {
+  margin: 0.45rem 0 0.65rem;
+}
+
+.provider-contact-box {
+  background-color: var(--sand-light);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.provider-contact-box h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.provider-contact-line {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.provider-contact-line strong {
+  color: var(--forest);
+}
+
+.provider-standards {
+  margin-bottom: 2rem;
+}
+
+.provider-standards h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+}
+
+.standards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.standard-item {
+  background-color: var(--ivory);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 0.95rem 1.1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.provider-pets-heading {
+  font-size: 1.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.provider-pets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.provider-pet-mini {
+  background-color: var(--ivory);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.provider-pet-mini img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.provider-pet-mini-body {
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex: 1;
+}
+
+.provider-pet-mini-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.provider-pet-mini-top h4 {
+  font-size: 1.18rem;
+}
+
+.provider-pet-mini-price {
+  font-weight: 700;
+  color: var(--terracotta-dark);
+}
+
+.provider-pet-record {
+  font-size: 0.85rem;
+  color: var(--forest);
+  background-color: rgba(125, 130, 101, 0.14);
+  padding: 0.45rem 0.7rem;
+  border-radius: var(--radius-sm);
+  margin: 0.35rem 0 0.65rem;
+}
+
+@media (max-width: 900px) {
+  .provider-header,
+  .standards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .provider-card {
+    padding: 1.5rem;
+  }
+}

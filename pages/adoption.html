@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Submit a demonstration adoption request on PetHouse for rescued and companion pets." />
+    <title>Adopt a Companion — PetHouse</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/paw-logo.svg" />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/adoption.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Welcome a Companion Home</span>
+          <h1>Adoption Application</h1>
+          <p>
+            Tell us a little about your home and daily rhythm. Every thoughtful match helps an animal settle safely for life.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-sm">
+        <div class="container">
+          <div class="demo-banner" style="margin-bottom: 2.25rem;">
+            <strong>Frontend Prototype Notice:</strong>
+            <span>
+              This form demonstrates PetHouse's adoption workflow and client-side validation. Submitting it displays a prototype confirmation locally without transmitting an actual application to any shelter or organization.
+            </span>
+          </div>
+
+          <div class="adoption-layout">
+            <!-- Selected Pet Preview -->
+            <aside class="selected-pet-preview" id="selected-pet-preview" aria-label="Selected Pet Details"></aside>
+
+            <!-- Form Card -->
+            <div>
+              <section class="adoption-form-card" id="adoption-form-card">
+                <h2>Adoption Request Form</h2>
+                <p>Fields marked below are validated before preview confirmation.</p>
+
+                <form id="adoption-form" novalidate>
+                  <div class="form-grid">
+                    <div class="form-group full">
+                      <label for="pet-select">Selected Pet</label>
+                      <select id="pet-select"></select>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="applicant-name">Applicant Full Name</label>
+                      <input type="text" id="applicant-name" placeholder="e.g., Meera Nair" required />
+                      <span class="field-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="applicant-phone">Contact Number</label>
+                      <input type="tel" id="applicant-phone" placeholder="e.g., +91 98765 43210" required />
+                      <span class="field-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="applicant-email">Email Address</label>
+                      <input type="email" id="applicant-email" placeholder="e.g., meera@example.com" required />
+                      <span class="field-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="applicant-city">City</label>
+                      <input type="text" id="applicant-city" placeholder="e.g., Bengaluru" required />
+                      <span class="field-error"></span>
+                    </div>
+
+                    <div class="form-group full">
+                      <label for="living-environment">Living Environment</label>
+                      <select id="living-environment" required>
+                        <option value="">Select your home setting...</option>
+                        <option value="Apartment with netted balcony">Apartment with netted balcony</option>
+                        <option value="Independent house with fenced yard">Independent house with fenced yard</option>
+                        <option value="Shared home / family residence">Shared home / family residence</option>
+                        <option value="Quiet studio / indoor-only space">Quiet studio / indoor-only space</option>
+                      </select>
+                      <span class="field-error"></span>
+                    </div>
+
+                    <div class="form-group full">
+                      <label for="adoption-reason">Reason for Adoption &amp; Daily Care Plan</label>
+                      <textarea
+                        id="adoption-reason"
+                        rows="4"
+                        placeholder="Share why you are hoping to welcome this companion and who will care for them daily..."
+                        required
+                      ></textarea>
+                      <span class="field-error"></span>
+                    </div>
+                  </div>
+
+                  <div class="form-submit-row">
+                    <small style="color: var(--text-muted);">Prototype demonstration — no external submission sent.</small>
+                    <button type="submit" class="btn btn-primary">Submit Adoption Request</button>
+                  </div>
+                </form>
+              </section>
+
+              <!-- Confirmation View -->
+              <section class="adoption-confirmation hidden" id="adoption-confirmation" aria-live="polite">
+                <div class="confirmation-icon" aria-hidden="true">&#10003;</div>
+                <h2>Adoption Request Preview Recorded</h2>
+                <p>
+                  Thank you for taking a compassionate step. In this frontend prototype, your responses have been validated locally and no real request was dispatched to a shelter or provider.
+                </p>
+
+                <div class="confirmation-summary" id="confirmation-summary"></div>
+
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem;">
+                  <button type="button" id="submit-another-btn" class="btn btn-outline btn-sm">
+                    Modify or Try Another Pet
+                  </button>
+                  <a href="explore.html" class="btn btn-primary btn-sm">Back to Explore Pets</a>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/adoption.js"></script>
+  </body>
+</html>

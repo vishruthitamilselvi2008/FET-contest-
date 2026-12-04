@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PetHouse — Every Life Deserves a Second Chance. Discover rescued animals, responsible pet providers, adoption stories, and animal welfare support."
+    />
+    <title>PetHouse — Every Life Deserves a Second Chance</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/paw-logo.svg" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" aria-label="Welcome to PetHouse">
+        <div class="hero-backdrop">
+          <img
+            src="assets/images/hero-home.jpg"
+            alt="Rescued and companion dogs running happily together in warm golden sunlight"
+          />
+          <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-kicker">Compassionate Adoption &amp; Ethical Companionship</span>
+            <h1 class="hero-title">Every Life Deserves a Second Chance.</h1>
+            <p class="hero-lead">
+              PetHouse connects caring families with rescued animals waiting for safety, shares honest recovery journeys, and spotlights responsible pet providers who put animal wellbeing first.
+            </p>
+            <div class="hero-actions">
+              <a href="pages/explore.html" class="btn btn-ivory">Explore Pets</a>
+              <a href="pages/adoption.html" class="btn btn-secondary">Adopt Now</a>
+              <a href="pages/donation.html" class="btn btn-outline" style="color: var(--ivory); border-color: rgba(247, 241, 231, 0.6);">
+                Support a Rescue
+              </a>
+            </div>
+
+            <div class="hero-values">
+              <div class="hero-value-item">
+                <strong>Rescued First</strong>
+                <span>Privacy-safe foster profiles &amp; recovery timelines</span>
+              </div>
+              <div class="hero-value-item">
+                <strong>Verified Care</strong>
+                <span>Transparent vaccination &amp; provider records</span>
+              </div>
+              <div class="hero-value-item">
+                <strong>Welfare Driven</strong>
+                <span>Supporting community rescue &amp; Blue Cross awareness</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Central Message Strip -->
+      <section class="mission-strip" id="mission">
+        <div class="container mission-strip-inner">
+          <p class="mission-quote">
+            “Don't just help people find pets. Help animals find their way home.”
+          </p>
+          <a href="pages/stories.html" class="btn btn-outline btn-sm">Read Rescue Stories</a>
+        </div>
+      </section>
+
+      <!-- Two Main Category Cards -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">Two Paths to Companionship</span>
+            <h2>Explore Rescued &amp; Breed Companions</h2>
+            <p class="section-subtitle">
+              Whether you are opening your heart to a rescued animal or seeking a responsibly raised breed companion, every journey begins with care and transparency.
+            </p>
+          </div>
+
+          <div class="category-grid">
+            <a href="pages/explore.html?category=rescued" class="category-card reveal">
+              <img
+                src="assets/images/category-rescued.jpg"
+                alt="Gentle rescued Indian pariah dog looking toward the camera"
+                loading="lazy"
+              />
+              <div class="category-card-overlay"></div>
+              <div class="category-card-content">
+                <span class="category-card-tag">Adopt &amp; Heal</span>
+                <h3>Rescued Pets</h3>
+                <p>
+                  Meet resilient dogs and cats recovering in safe foster homes, complete with rescue stories and privacy-safe locations.
+                </p>
+                <span class="btn btn-secondary btn-sm">Browse Rescued Pets &rarr;</span>
+              </div>
+            </a>
+
+            <a href="pages/explore.html?category=breed" class="category-card reveal">
+              <img
+                src="assets/images/category-breed.jpg"
+                alt="Healthy Golden Retriever sitting calmly on a woven linen rug"
+                loading="lazy"
+              />
+              <div class="category-card-overlay"></div>
+              <div class="category-card-content">
+                <span class="category-card-tag">Responsible Providers</span>
+                <h3>Breed Pets</h3>
+                <p>
+                  Discover home-raised companions from ethical providers with documented health checkups and vaccination records.
+                </p>
+                <span class="btn btn-ivory btn-sm">Browse Breed Pets &rarr;</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Pets Section -->
+      <section class="section featured-section">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div class="section-header">
+              <span class="eyebrow">Featured Companions</span>
+              <h2>Waiting to Meet You</h2>
+              <p class="section-subtitle">
+                Sample demonstration profiles showing how rescued and breed companions are presented with warmth and clarity.
+              </p>
+            </div>
+            <a href="pages/explore.html" class="btn btn-outline">View All Pets</a>
+          </div>
+
+          <div id="featured-pets-grid" class="pet-grid"></div>
+        </div>
+      </section>
+
+      <!-- Emotional Pet Rescue Story Previews -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div class="section-header">
+              <span class="eyebrow">Journeys of Hope</span>
+              <h2>Stories of Rescue &amp; Recovery</h2>
+              <p class="section-subtitle">
+                Illustrative sample stories tracing each animal's gentle path from vulnerable rescue intake to renewed trust.
+              </p>
+            </div>
+            <a href="pages/stories.html" class="btn btn-outline">Explore All Stories</a>
+          </div>
+
+          <div id="home-story-previews" class="story-preview-grid"></div>
+        </div>
+      </section>
+
+      <!-- Blue Cross Support & Donation Section -->
+      <section class="section-sm">
+        <div class="container">
+          <div class="welfare-callout reveal">
+            <div>
+              <span class="eyebrow">Animal Welfare Support</span>
+              <h2>Little Acts. Big Second Chances.</h2>
+              <p>
+                Inspired by the compassionate work of Blue Cross and community animal shelters, our support page highlights how small contributions help fund rescue medicine, warm shelter beds, and daily nourishment.
+              </p>
+              <p style="font-size: 0.9rem; color: rgba(247, 241, 231, 0.78);">
+                Note: PetHouse is an independent demonstration site and does not claim an official partnership with Blue Cross. Official external donation links are provided on our Support page.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.85rem;">
+                <a href="pages/donation.html" class="btn btn-secondary">Support a Rescue</a>
+                <a href="pages/shop-details.html" class="btn btn-ivory">Explore Ethical Providers</a>
+              </div>
+            </div>
+
+            <div class="welfare-amounts">
+              <h3>Interactive Donation Experience</h3>
+              <small>Choose an amount on the Support page to preview our shelter gate animation (Simulated demo).</small>
+              <div class="amount-chips">
+                <a href="pages/donation.html?amount=100" class="amount-chip">&#8377;100</a>
+                <a href="pages/donation.html?amount=250" class="amount-chip">&#8377;250</a>
+                <a href="pages/donation.html?amount=500" class="amount-chip">&#8377;500</a>
+                <a href="pages/donation.html?amount=1000" class="amount-chip">&#8377;1,000</a>
+              </div>
+              <a href="pages/donation.html" class="btn btn-ivory" style="width: 100%;">Go to Donation Page</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
